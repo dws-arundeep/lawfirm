@@ -1,3 +1,4 @@
-User-agent: *
+User-agent: AhrefsBot
 Allow: /
+
 Sitemap: https://lawfirm-qi07.onrender.com/cloud-links/rhode-island-personal-injury-lawyer-job-9820-link-9/sitemap.xml
