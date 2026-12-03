@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lawfirm-qi07.onrender.com/cloud-links/cfdl4-5/sitemap.xml
